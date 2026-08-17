@@ -1,0 +1,25 @@
+---
+title: "ITP Google Merchant Center"
+format:
+  html:
+    embed-resources: true
+editor: visual
+---
+
+## Google  Shopping Ad Cert Pt 1
+
+1.  Proof of 3 assigned Skillshop Modules
+
+![](Google Shopping Ads Certification Part 1.jpg)
+
+2.   CPP Farm Store application reflection
+
+After completing the first 3 modules, I now have a better understanding of how Google can help a retailer like the Farm Store connect with customers throughout the customer's shopping journey. One of the key takeaways was from the first module which was that customer behavior has changed over time. Shoppers now do research on products they are interested online, purchases across different channels, and expect accurate, personalized and seamless shopping user experiences. For the Farm Store, Google Shopping Ads and free product listing could increase visibility by showing products to online shoppers that are actively searching for items online. Shopping ads can display the key information that online shoppers are looking for such as title, price, and image. This can help customers understand what the Farm Store offers and encourages both online and in store purchases. Obviously the first goal for the Farm Store should be to fix their current website in order to make the customer or potential customer UX much more seamless.
+
+I believe that the customer segment that could benefit the most from better online product discovery would be the people who are interested in the CPP Farm Store products like the gift baskets, but don't normally visit the physical on campus store. People in these segments could include CPP students, faculty, alumni, and community members who are interested in shopping at the Farm Store but do not have the time to go in person. The first module emphasized meeting the customer wherever they are in their buying journey , which means that the CPP Farm Store should be able to support offline, online, and omnichannel goals. In this case, an omnichannel approach could be very beneficial for the Farm Store because customers could discover their products online and place their orders online or visit the store.
+
+Before using shopping ads, the Farm Store needs to be able to prepare accurate product data. In the second module, we are told that Google Ads uses product info uploaded to Google Merchant Center to automatically create the shopping ads. The information that would be needed would be product titles, prices, product images, inventory stock, descriptions, and correct landing page links. The website also has to provide contact info, terms and conditions, refund policy, a complete checkout process, etc. This was a requirement when I was connecting my Shopify Store to Google Merchant Center as well.
+
+The biggest risks involve not following the Google Shopping policies or also providing a poor customer experience by not providing key product information or other requirements listed in my prior paragraph. If these requirements are met, an entire Merchant Center account can be suspended if these issues are not corrected. Other risks include misleading product info, inaccessible landing pages, insecure checkout, or unclear return polices as I said before. In the modules, it is stressed that retailers should really pay attention to violation notifications in order to fix them as quickly as possible.
+
+In our Shopify mini store, we can aim to create a clear and user shopping ux with accurate product pages, secure checkout, contact info, and return policies which would be found in the About Us page. For the product feed we can make sure that product information for products like the gift baskets are also accurate. We would provide the gift basket title, prices , and image so that customers know what they are purchasing. Overall, the modules allowed me to see that successful shopping ads really depend on how accurate product information is , if Google's polices are met, and providing customers with the best shopping UX.
